@@ -1,0 +1,30 @@
+body{
+    background-color: aliceblue;
+}
+h1{
+    display: flex;
+    justify-content: center;
+}
+.box{
+    width: 300px;
+    height: 250px;
+    background-color: red;
+    position: absolute;
+    border-radius: 8px;
+    animation-name: myAnimation;
+    animation-duration: 5s;
+    /* animation-timing-function: linear; */
+    animation-iteration-count: 2;
+    animation-direction: alternate-reverse;
+
+}
+/* .box:hover{
+    background-color: brown;
+} */
+@keyframes myAnimation{
+    25%{background-color: red; top: 0px; left: 0px;}
+    50%{background-color: greenyellow; top: 70%; left: 0px;}
+    75%{background-color: blue; top: 70%; left: 70%; }
+    100%{background-color: green; top: 0px; left: 70%;}
+    125%{background-color: purple; top: 0px; left: 0px;}
+}
